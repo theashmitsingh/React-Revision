@@ -1,0 +1,71 @@
+.counter-container {
+  width: 100%;
+  max-width: 320px;
+  margin: 40px auto;
+  background-color: #fdfbf7;
+  border: 1px solid #e6e0d6;
+  border-radius: 20px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  box-shadow: 0 8px 24px rgba(28, 27, 25, 0.05);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.3s ease;
+}
+
+.counter-container:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(28, 27, 25, 0.09);
+  border-color: #d6cec0;
+}
+
+.counter-badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #b86b35;
+  background-color: #f5ece4;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+#para {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #57534e;
+  margin: 4px 0;
+  line-height: 1.5;
+}
+
+.count-number {
+  font-weight: 700;
+  color: #1c1b19;
+  font-size: 1.2rem;
+}
+
+#btn {
+  width: 100%;
+  background-color: #1c1b19;
+  color: #fdfbf7;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 0.925rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.15s ease;
+}
+
+#btn:hover {
+  background-color: #b86b35;
+}
+
+#btn:active {
+  transform: scale(0.98);
+}

@@ -1,0 +1,22 @@
+button {
+  width: 100%;
+  background-color: #f4f1ea;
+  color: #141413;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 0.925rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.15s ease;
+}
+
+button:hover {
+  background-color: #d97736;
+  color: #ffffff;
+}
+
+button:active {
+  transform: scale(0.98);
+}

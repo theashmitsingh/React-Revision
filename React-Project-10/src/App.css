@@ -1,0 +1,116 @@
+button {
+  width: 100%;
+  background-color: #f4f1ea;
+  color: #141413;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 0.925rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.15s ease;
+}
+
+button:hover {
+  background-color: #d97736;
+  color: #ffffff;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+input[type="text"] {
+  width: 100%;
+  max-width: 340px;
+  background-color: rgba(28, 27, 25, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  color: #f4f1ea;
+  border: 1px solid #3a3833;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 0.925rem;
+  font-family: inherit;
+  outline: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+input[type="text"]::placeholder {
+  color: #a8a29e;
+}
+
+input[type="text"]:hover {
+  border-color: #57534e;
+}
+
+input[type="text"]:focus {
+  background-color: #242320;
+  border-color: #d97736;
+  box-shadow: 0 0 0 3px rgba(217, 119, 54, 0.18), 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+form {
+  width: 100%;
+  max-width: 420px;
+  margin: 48px auto;
+  padding: 32px 28px;
+  background-color: rgba(28, 27, 25, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid #3a3833;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+}
+
+form label {
+  font-size: 30px;
+  font-weight: 500;
+  color: #a8a29e;
+  letter-spacing: 0.01em;
+}
+
+form input[type="text"]::placeholder {
+  color: #78716c;
+}
+
+form input[type="text"]:hover {
+  border-color: #57534e;
+}
+
+form input[type="text"]:focus {
+  background-color: #1c1b19;
+  border-color: #d97736;
+  box-shadow: 0 0 0 3px rgba(217, 119, 54, 0.18);
+}
+
+form button[type="submit"],
+form input[type="submit"] {
+  margin-top: 4px;
+  width: 100%;
+  background-color: #f4f1ea;
+  color: #141413;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-size: 0.925rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.15s ease;
+}
+
+form button[type="submit"]:hover,
+form input[type="submit"]:hover {
+  background-color: #d97736;
+  color: #ffffff;
+}
+
+form button[type="submit"]:active,
+form input[type="submit"]:active {
+  transform: scale(0.98);
+}
